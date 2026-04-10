@@ -5,7 +5,7 @@ import time
 
 keyboard = Controller()
 
-def fpress(type):
+def fpress(type, t):
     if type == "enter":
         type = Key.enter
     if type == "esc":
@@ -13,7 +13,9 @@ def fpress(type):
     keyboard.press(type)
     time.sleep(0.1)
     keyboard.release(type)
+    time.sleep(t)
     
 
-def ftype(type):
+def ftype(type, t):
     keyboard.type(type)
+    time.sleep(t)

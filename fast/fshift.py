@@ -9,4 +9,4 @@ mouse = Controller()
 def fshift(x, y):
     with keyboard.pressed(Key.shift):
         for i in range (3):
-            fast.mouse.fclick(x, y)
+            fast.mouse.fclick(x, y, 0)
